@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 2rem;
+
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 4rem;
+
+    button {
+        padding: 1rem 2rem;
+        font-size: 1.5rem;
+        border: none;
+        border-radius: 0.5rem;
+        background-color: #007bff;
+        color: white;
+        cursor: pointer;
+    }
+}

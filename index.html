@@ -4,12 +4,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homework</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Weather Widget</title>
 </head>
 
 <body>
-    <h1>Homework</h1>
+    <div class="weather-widget">
+        <div class="weather-header">
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M3.41345 10.7445C2.81811 10.513 2.52043 10.3972 2.43353 10.2304C2.35819 10.0858 2.35809 9.91354 2.43326 9.76886C2.51997 9.60195 2.8175 9.48584 3.41258 9.25361L20.3003 2.66327C20.8375 2.45364 21.1061 2.34883 21.2777 2.40616C21.4268 2.45596 21.5437 2.57292 21.5935 2.72197C21.6509 2.8936 21.5461 3.16219 21.3364 3.69937L14.7461 20.5871C14.5139 21.1822 14.3977 21.4797 14.2308 21.5664C14.0862 21.6416 13.9139 21.6415 13.7693 21.5662C13.6025 21.4793 13.4867 21.1816 13.2552 20.5862L10.6271 13.8282C10.5801 13.7074 10.5566 13.647 10.5203 13.5961C10.4881 13.551 10.4487 13.5115 10.4036 13.4794C10.3527 13.4431 10.2923 13.4196 10.1715 13.3726L3.41345 10.7445Z"
+                        fill="#D9D9D9" />
+                </svg>
+
+
+                <p id="location">Location</p>
+            </div>
+            <div>
+                <p id="date">Date</p>
+                <button id="refresh-button" type="button" aria-label="Refresh weather">
+                    <svg class="refresh-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M2 14C2 14 2.12132 14.8492 5.63604 18.364C9.15076 21.8787 14.8492 21.8787 18.364 18.364C19.6092 17.1187 20.4133 15.5993 20.7762 14M8 14H2V20M22 10C22 10 21.8787 9.15076 18.364 5.63604C14.8492 2.12132 9.15076 2.12132 5.63604 5.63604C4.39076 6.88131 3.58669 8.40072 3.22383 10M16 10H22V4"
+                            stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+
+                </button>
+
+            </div>
+        </div>
+
+        <div class="weather-main">
+            <p id="temperature">--°C</p>
+            <p id="description">Weather</p>
+        </div>
+
+        <div class="weather-details">
+            <div>
+                <span class="data-label">Humidity</span>
+                <span class="data-value" id="humidity">--%</span>
+            </div>
+
+            <div>
+                <span class="data-label">Wind</span>
+                <span class="data-value" id="wind">-- km/h</span>
+            </div>
+
+            <div>
+                <span class="data-label">Pressure</span>
+                <span class="data-value" id="pressure">-- hPa</span>
+            </div>
+
+            <div>
+                <span class="data-label">Feels like</span>
+                <span class="data-value" id="feels-like">--°C</span>
+            </div>
+
+            <div>
+                <span class="data-label">Visibility</span>
+                <span class="data-value" id="visibility">-- km</span>
+            </div>
+
+            <div>
+                <span class="data-label">Cloud cover</span>
+                <span class="data-value" id="cloud-cover">--%</span>
+            </div>
+        </div>
+
+        <img class="weather-img" src="weather-img.png" alt="Weather Icon" />
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
 </body>
-<script src="script.js"></script>
 
 </html>

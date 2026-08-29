@@ -4,12 +4,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Homework</title>
 </head>
 
 <body>
-    <h1>Homework</h1>
+    <section class="slider" aria-label="Customer testimonials">
+
+        <button class="prev-button" type="button" aria-label="Previous testimonial">
+            <svg width="24" height="24" aria-hidden="true">
+                <use href="assets/sprite.svg#ic-arrow-left"></use>
+            </svg>
+        </button>
+
+
+        <div class="slides-container">
+
+            <div class="slide">
+                <img src="assets/1.jpg" alt="Mochi von Whiskers" class="testimonial-image">
+
+                <div class="testimonial-content">
+
+                    <div class="testimonial-rating" role="img" aria-label="5 out of 5 stars">
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+                    </div>
+
+                    <blockquote class="testimonial-quote">
+                        “I had no idea what I ordered, but it arrived in a box. The box was
+                        excellent. I have been sitting in it for three days. Five stars.”
+                    </blockquote>
+
+                    <div class="testimonial-author">
+                        <span class="author-name">Mochi von Whiskers</span>
+                        <span class="author-role">Box Quality Inspector</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="slide">
+                <img src="assets/2.jpg" alt="Sir Fluffington" class="testimonial-image">
+
+                <div class="testimonial-content">
+
+                    <div class="testimonial-rating" role="img" aria-label="5 out of 5 stars">
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+                    </div>
+
+                    <blockquote class="testimonial-quote">
+                        “Finally, a service that understands my needs: plenty of space,
+                        immediate attention, and absolutely no questions about why there’s
+                        fur everywhere.”
+                    </blockquote>
+
+                    <div class="testimonial-author">
+                        <span class="author-name">Sir Fluffington</span>
+                        <span class="author-role">Professional Supervisor</span>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="slide">
+                <img src="assets/3.jpg" alt="Luna" class="testimonial-image">
+
+                <div class="testimonial-content">
+
+                    <div class="testimonial-rating" role="img" aria-label="4 out of 5 stars">
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg class="selected" width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+
+                        <svg width="24" height="24" aria-hidden="true">
+                            <use href="assets/sprite.svg#ic-star"></use>
+                        </svg>
+                    </div>
+
+                    <blockquote class="testimonial-quote">
+                        “Great experience overall. I removed one star because a human
+                        tried to move me from my favorite chair. The company denies
+                        responsibility. Investigation ongoing.”
+                    </blockquote>
+
+                    <div class="testimonial-author">
+                        <span class="author-name">Luna</span>
+                        <span class="author-role">Senior Chair Occupant</span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <button class="next-button" type="button" aria-label="Next testimonial">
+            <svg width="24" height="24" aria-hidden="true">
+                <use href="assets/sprite.svg#ic-arrow-right"></use>
+            </svg>
+        </button>
+
+
+        <div class="slider-dots">
+            <button class="slider-dot" type="button" data-index="0" aria-label="Go to testimonial 1"></button>
+
+            <button class="slider-dot" type="button" data-index="1" aria-label="Go to testimonial 2"></button>
+
+            <button class="slider-dot" type="button" data-index="2" aria-label="Go to testimonial 3"></button>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 
 </html>
